@@ -1,0 +1,21 @@
+ .topbar {
+    background-color: #e4acd9;
+    padding: 8px 0;
+    font-size: 14px;
+}
+.topbar a, .topbar span {
+    color: #ffffff;
+    text-decoration: none;
+}
+.topbar a:hover {
+    text-decoration: underline;
+}
+.topbar .bi {
+    color: #ffffff;
+    margin-right: 5px;
+}
+.topbar .social-links a {
+    color: #ffffff;
+    margin-left: 10px;
+    font-size: 16px;
+}
